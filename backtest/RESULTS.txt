@@ -27,6 +27,7 @@ GW13 (snapshot taken 10.9h before the deadline)
   MID                    n= 301  MAE=0.93  bias=-0.21  RMSE=1.81  r=0.57  (pred 1.14 vs actual 1.36)
   FWD                    n=  79  MAE=1.03  bias=-0.28  RMSE=2.24  r=0.46  (pred 1.01 vs actual 1.29)
   GW14: not finished yet, skipping
+  GW15: not finished yet, skipping
 
 GW2 (snapshot taken 0.3h before the deadline)
   all players            n= 620  MAE=1.23  bias=-0.20  RMSE=2.18  r=0.56  (pred 1.24 vs actual 1.43)
