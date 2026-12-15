@@ -1,6 +1,6 @@
 # FantasyTeamHub
 
-[![CI](https://github.com/samuele-perrone/fantasy_team/actions/workflows/ci.yml/badge.svg)](https://github.com/samuele-perrone/fantasy_team/actions/workflows/ci.yml)
+[![CI](https://github.com/sam-perrone/fantasy_team/actions/workflows/ci.yml/badge.svg)](https://github.com/sam-perrone/fantasy_team/actions/workflows/ci.yml)
 
 **Live: [fantasyteamhub.com](https://fantasyteamhub.com)**
 
