@@ -33,7 +33,13 @@ GW14 (snapshot taken 7.5h before the deadline)
   DEF                    n= 220  MAE=1.34  bias=-0.37  RMSE=2.41  r=0.42  (pred 1.13 vs actual 1.49)
   MID                    n= 301  MAE=1.06  bias=-0.20  RMSE=2.14  r=0.49  (pred 1.15 vs actual 1.36)
   FWD                    n=  79  MAE=0.98  bias=-0.27  RMSE=2.15  r=0.58  (pred 1.02 vs actual 1.29)
-  GW15: not finished yet, skipping
+
+GW15 (snapshot taken 1.7h before the deadline)
+  all players            n= 679  MAE=1.13  bias=-0.28  RMSE=2.23  r=0.55  (pred 1.08 vs actual 1.36)
+  GKP                    n=  77  MAE=0.92  bias=+0.06  RMSE=1.86  r=0.63  (pred 0.93 vs actual 0.87)
+  DEF                    n= 221  MAE=1.25  bias=-0.16  RMSE=2.12  r=0.47  (pred 1.11 vs actual 1.27)
+  MID                    n= 302  MAE=1.09  bias=-0.41  RMSE=2.17  r=0.59  (pred 1.10 vs actual 1.51)
+  FWD                    n=  79  MAE=1.15  bias=-0.45  RMSE=2.98  r=0.51  (pred 1.06 vs actual 1.51)
   GW16: not finished yet, skipping
 
 GW2 (snapshot taken 0.3h before the deadline)
@@ -93,4 +99,4 @@ GW9 (snapshot taken 0.2h before the deadline)
   FWD                    n=  79  MAE=0.98  bias=-0.27  RMSE=2.21  r=0.57  (pred 1.02 vs actual 1.29)
 
 Across all scored gameweeks
-  all players            n=8626  MAE=1.12  bias=-0.26  RMSE=2.14  r=0.52  (pred 1.11 vs actual 1.37)
+  all players            n=9305  MAE=1.12  bias=-0.26  RMSE=2.15  r=0.53  (pred 1.11 vs actual 1.37)
